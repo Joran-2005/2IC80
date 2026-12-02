@@ -1,12 +1,16 @@
-# SupportHub
+# 2IC80 Lab on Offensive Computer Security
 
-SupportHub is a demo workspace for support tickets, projects, documents, team messaging, and finance approvals. This repository contains the code for the security analysis midterm deliverable.
+SupportHub is a demo workspace for support tickets, projects, documents, team messaging, and finance approvals. This repository contains the midterm code deliverable for [TU/e course 2IC80](https://canvas.tue.nl/courses/34450).
 
-## Run locally
+- [source/](source/) contains the SupportHub application and Docker setup.
+- [scripts/](scripts/) is where the group will add its vulnerability demonstration scripts.
 
-With Docker and Docker Compose installed, run:
+## Run SupportHub locally
+
+With Docker and Docker Compose installed, run from the repository root:
 
 ```sh
+cd source
 docker compose up --build
 ```
 
