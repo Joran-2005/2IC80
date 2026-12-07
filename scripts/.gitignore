@@ -1,0 +1,10 @@
+# Generated PoC artifacts — contain password hashes / plaintext, do not commit
+*.db
+*.db-wal
+*.db-shm
+*.answers.csv
+*.wordlist.txt
+supporthub-dump.db
+dump.csv
+log.txt
+rockyou.txt
