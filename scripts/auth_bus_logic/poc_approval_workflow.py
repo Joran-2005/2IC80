@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 SupportHub - PoC: financial / approval-workflow abuse
-2IC80 penetration test | category: Financial and approval workflow | Finding #2
+2IC80 penetration test | category: Financial and approval workflow
 
 The expense-approval flow performs no role checks
 (app.py:315-320):
@@ -96,7 +96,7 @@ def run(base):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.strip().splitlines()[0])
-    ap.add_argument("--url", default=C.DEFAULT_URL, help="target server (default: %(default)s)")
+    ap.add_argument("--url", default=C.DEFAULT_URL, help="target server")
     args = ap.parse_args()
 
     print("=" * 72)

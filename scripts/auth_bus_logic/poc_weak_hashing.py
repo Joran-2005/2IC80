@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 SupportHub - Proof of Concept: weak password hashing (unsalted SHA-256)
-2IC80 penetration test | authentication findings | authorized self-assessment
+2IC80 penetration test | authentication findings 
 
 Demonstrates the real-world impact of app.py:hash_pw() (line 22):
 
@@ -16,13 +16,10 @@ per-user random salt. Consequences this script proves against the app's OWN hash
 
 Runs standalone on a synthetic 'leaked' table, or against your real instance's DB.
 
-    python3 poc_weak_hashing.py                      # self-contained demo
-    python3 poc_weak_hashing.py --db supporthub.db   # your own DB dump
+    python3 poc_weak_hashing.py
+    python3 poc_weak_hashing.py --db supporthub.db
     python3 poc_weak_hashing.py --wordlist rockyou.txt
     python3 poc_weak_hashing.py --hash <64-hex-sha256>
-
-Pull the real hashes from your own instance with:
-    sqlite3 /data/supporthub.db "SELECT email, password FROM users"
 """
 import argparse, hashlib, sqlite3, time
 from collections import defaultdict

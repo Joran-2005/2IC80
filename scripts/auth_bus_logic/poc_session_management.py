@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 SupportHub - PoC: session token accepted in the URL
-2IC80 penetration test | category: Session management | Finding #5
+2IC80 penetration test | category: Session management 
 
 app.py:202 reads the session token from the ?token= query string as well as
 from the Authorization header, and the UI builds CSV-export and document-
@@ -43,7 +43,7 @@ def run(base, token = None):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.strip().splitlines()[0])
-    ap.add_argument("--url", default=C.DEFAULT_URL, help="target server (default: %(default)s)")
+    ap.add_argument("--url", default=C.DEFAULT_URL, help="target server")
     ap.add_argument("--token", default=None, help="target server (default: None)")
     args = ap.parse_args()
 
